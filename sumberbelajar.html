@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumber Belajar | ALPRO TREASURE MAP</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+
+    <!-- Tailwind CSS CDN & Konfigurasi -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+</head>
+<body class="bg-parchment text-slate-800 font-sans antialiased selection:bg-gold/30 selection:text-navy-dark">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="sticky top-0 z-50 bg-navy/95 backdrop-blur-md text-white border-b border-white/10 shadow-lg shadow-navy-dark/15">
+        <div class="w-full px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+            
+            <!-- Brand + Slot Template Logo -->
+            <a href="index.html" class="group flex items-center gap-3.5 shrink-0">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 flex items-center justify-center shrink-0">
+                    <img src="img/logo.png" alt="Logo ALPRO" class="w-full h-full object-contain scale-110"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <span class="hidden w-full h-full items-center justify-center font-mono text-[10px] font-bold text-gold tracking-tighter">
+                        LOGO
+                    </span>
+                </div>
+
+                <div class="flex flex-col">
+                    <span class="font-serif text-xl sm:text-[22px] font-bold tracking-tight text-white group-hover:text-gold transition-colors leading-tight">
+                        ALPRO Treasure Map
+                    </span>
+                    <span class="font-mono text-[10px] sm:text-[11px] uppercase tracking-widest text-sky-300/90 mt-0.5">
+                        Eksplorasi Algoritma &amp; Pemrograman
+                    </span>
+                </div>
+            </a>
+
+            <!-- Tombol Hamburger Mobile -->
+            <button id="hamburger-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl hover:bg-white/10 transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex items-center gap-8 lg:gap-9">
+                <a href="index.html" class="py-2 text-[15px] font-normal text-white/80 hover:text-white transition-colors">Beranda</a>
+                <a href="petabelajar.html" class="py-2 text-[15px] font-normal text-white/80 hover:text-white transition-colors">Peta Belajar</a>
+                <a href="sumberbelajar.html" class="relative py-2 text-[15px] font-semibold text-white after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2.5px] after:bg-gold after:rounded-full">Sumber Belajar</a>
+                <a href="tentang.html" class="py-2 text-[15px] font-normal text-white/80 hover:text-white transition-colors">Tentang</a>
+            </nav>
+
+            <!-- Tombol CTA Kanan -->
+            <div class="hidden md:block shrink-0">
+                <a href="petabelajar.html" class="inline-flex items-center px-6 py-2.5 rounded-full bg-gold hover:bg-amber-400 text-navy-dark text-sm font-bold shadow-md shadow-black/20 hover:-translate-y-0.5 transition-all">
+                    Mulai Belajar
+                </a>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-white/10 px-6 py-4 space-y-3">
+            <a href="index.html" class="block py-2 text-[15px] font-normal text-white/85 hover:text-white">Beranda</a>
+            <a href="petabelajar.html" class="block py-2 text-[15px] font-normal text-white/85 hover:text-white">Peta Belajar</a>
+            <a href="sumberbelajar.html" class="block py-2 text-[15px] font-semibold text-gold">Sumber Belajar</a>
+            <a href="tentang.html" class="block py-2 text-[15px] font-normal text-white/85 hover:text-white">Tentang</a>
+            <a href="petabelajar.html" class="block text-center mt-2 py-2.5 rounded-full bg-gold text-navy-dark text-sm font-bold">Mulai Belajar</a>
+        </div>
+    </header>
+
+    <!-- ================= KONTEN UTAMA (MAIN) ================= -->
+    <main>
+
+        <!-- Section Hero -->
+        <section id="sb-hero" class="relative overflow-hidden py-16 md:py-20 bg-gradient-to-br from-[#fcfaf5] via-[#f4ede0] to-[#eae0cc]">
+            <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-gold/15 blur-3xl"></div>
+            <div class="max-w-7xl mx-auto px-6 relative">
+                <div class="grid lg:grid-cols-12 gap-12 items-center">
+                    
+                    <div class="lg:col-span-7 space-y-5">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold/15 border border-gold/30 font-mono text-[11px] font-bold tracking-widest uppercase text-gold-dark">
+                            Perpustakaan Perbekalan Petualangan
+                        </span>
+                        <h1 class="font-serif text-4xl sm:text-5xl font-extrabold text-slate-900 leading-tight">
+                            Perbekalan untuk
+                            <em class="block italic font-bold text-gold-dark mt-1">Petualanganmu</em>
+                        </h1>
+                        <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl">
+                            Koleksi materi pembelajaran terkurasi dari Kelas Terbuka, Petani Kode, dan Jagat Koding, dilengkapi modul ringkas siap unduh untuk menaklukkan logika komputasi.
+                        </p>
+
+                        <div class="grid sm:grid-cols-3 gap-3 pt-2">
+                            <div class="p-4 rounded-2xl bg-white/85 border border-stone-200/80 shadow-sm">
+                                <span class="block font-mono text-[10px] font-bold uppercase tracking-wider text-gold-dark mb-1">Alur Belajar</span>
+                                <span class="block text-base font-bold text-slate-900">6 Tahap Utama</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">30 Video &amp; Modul Drive</span>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/85 border border-stone-200/80 shadow-sm">
+                                <span class="block font-mono text-[10px] font-bold uppercase tracking-wider text-gold-dark mb-1">Referensi Pilihan</span>
+                                <span class="block text-base font-bold text-slate-900">3 Kreator Utama</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">Kelas Terbuka, Petani Kode, Jagat Koding</span>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/85 border border-stone-200/80 shadow-sm">
+                                <span class="block font-mono text-[10px] font-bold uppercase tracking-wider text-gold-dark mb-1">Fokus Bahasa</span>
+                                <span class="block text-base font-bold text-slate-900">Bahasa C/C++</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">Fondasi Algoritma Dasar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5">
+                        <figure class="relative rounded-3xl overflow-hidden border-4 border-navy shadow-2xl shadow-navy-dark/25 aspect-[4/3] group">
+                            <img src="img/algoritma.jpg" alt="Peti harta karun terbuka berisi gulungan peta dan kristal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <figcaption class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-navy-dark via-navy-dark/90 to-transparent text-white flex items-center justify-between gap-3">
+                                <div>
+                                    <strong class="block text-base font-bold">Pusat Materi ALPRO</strong>
+                                    <small class="font-mono text-[11px] uppercase tracking-wider text-sky-300">Video YouTube &amp; Modul Drive</small>
+                                </div>
+                                <span class="px-3.5 py-1 rounded-full bg-gold text-navy-dark font-mono text-[11px] font-bold uppercase">Siap Belajar</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Rute Navigasi 6 Tahap -->
+        <section id="sb-route" class="py-8 bg-parchment-dark/80 border-y border-stone-300/70">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                    <h2 class="text-sm font-bold text-navy">Rute Navigasi Ekspedisi Belajar</h2>
+                    <span class="font-mono text-xs text-slate-500">Klik tahap untuk menampilkan video YouTube &amp; modul spesifik</span>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3" id="stage-selector">
+                    <!-- Diisi dinamis oleh js/sumberbelajar.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Pencarian, Rekomendasi Utama & Katalog -->
+        <section id="sb-featured-area" class="py-12 bg-parchment">
+            <div class="max-w-7xl mx-auto px-6 space-y-10">
+                
+                <!-- Bar Pencarian & Filter -->
+                <div class="flex flex-wrap items-center gap-3">
+                    <div class="flex-1 min-w-[260px] flex items-center gap-3 pl-4 pr-2 py-2 rounded-full bg-white border border-stone-200/90 shadow-sm focus-within:border-gold transition-colors">
+                        <span class="material-symbols-outlined text-slate-400 text-xl">search</span>
+                        <input type="text" id="search-input" placeholder="Cari judul video, kreator, atau topik (misal: 'compiler', 'array', 'rekursi')..." aria-label="Cari materi" class="flex-1 bg-transparent text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none">
+                        <button type="button" id="btn-reset-search" class="px-4 py-1.5 rounded-full bg-stone-100 hover:bg-stone-200 text-slate-600 text-xs font-semibold transition-colors">Reset</button>
+                    </div>
+
+                    <div class="flex items-center gap-2" id="filter-buttons">
+                        <button type="button" data-filter="all" class="filter-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-navy text-white text-xs font-semibold shadow-sm transition-all">
+                            <span class="material-symbols-outlined text-base">apps</span>
+                            Semua
+                        </button>
+                        <button type="button" data-filter="video" class="filter-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white hover:border-gold border border-stone-200 text-slate-700 text-xs font-semibold transition-all">
+                            <span class="material-symbols-outlined text-base text-rose-600">play_circle</span>
+                            Video YT
+                        </button>
+                        <button type="button" data-filter="modul" class="filter-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white hover:border-gold border border-stone-200 text-slate-700 text-xs font-semibold transition-all">
+                            <span class="material-symbols-outlined text-base text-amber-600">folder_open</span>
+                            Modul Drive
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Kotak Rekomendasi Video Utama Per Tahap -->
+                <div id="featured-video-card" class="rounded-3xl bg-gradient-to-r from-[#ece5d5] to-[#e4dbc7] border border-stone-300/80 p-7 sm:p-9 shadow-sm grid lg:grid-cols-12 gap-8 items-center">
+                    <!-- Diisi dinamis oleh js/sumberbelajar.js -->
+                </div>
+
+                <!-- Header Katalog Perbekalan -->
+                <div class="pt-4">
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+                        <div>
+                            <span class="font-mono text-xs font-bold tracking-widest uppercase text-gold-dark" id="catalog-stage-label">GUDANG LOGISTIK TAHAP 01</span>
+                            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-1" id="catalog-stage-title">Daftar Video YouTube &amp; Modul Drive</h2>
+                        </div>
+                        <span class="font-mono text-xs font-bold text-slate-500 bg-white px-4 py-1.5 rounded-full border border-stone-200" id="catalog-count">
+                            Menampilkan 7 materi
+                        </span>
+                    </div>
+
+                    <!-- Grid Kartu Materi -->
+                    <div id="catalog-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Diisi dinamis oleh js/sumberbelajar.js -->
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section Laboratorium Logika Praktis -->
+        <section id="sb-lab" class="py-16 bg-gradient-to-br from-[#fdf1e7] to-[#f6e3d2] border-t border-amber-900/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <span class="font-mono text-xs font-bold tracking-widest uppercase text-gold-dark">Laboratorium Logika Praktis</span>
+                        <h2 class="font-serif text-3xl font-bold text-slate-900 mt-1.5 mb-1">Kenali Logika di Balik Kode</h2>
+                        <p class="text-slate-600 text-sm sm:text-base">Contoh kode program sederhana untuk menghitung muatan kapal maritim.</p>
+                    </div>
+                    <span class="self-start md:self-auto px-3.5 py-1.5 rounded-full bg-white/80 border border-amber-900/15 font-mono text-[11px] font-bold text-slate-600">
+                        FONDASI ALGORITMA DASAR
+                    </span>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-7 items-start">
+                    <div class="lg:col-span-7 rounded-3xl bg-navy border border-white/15 shadow-xl overflow-hidden">
+                        <div class="flex items-center justify-between px-5 py-3 bg-navy-dark border-b border-white/10">
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                            </div>
+                            <span class="font-mono text-xs text-sky-300">muatan_kapal.c</span>
+                            <button type="button" id="btn-copy-code" class="px-3 py-1 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark font-mono text-[11px] text-white transition-colors">
+                                Salin Kode
+                            </button>
+                        </div>
+<pre id="lab-code" class="p-6 font-mono text-xs sm:text-sm leading-relaxed text-slate-200 overflow-x-auto"><code><span class="text-slate-400">// Menghitung total muatan peti logistik</span>
+<span class="text-sky-300 font-semibold">#include</span> &lt;stdio.h&gt;
+
+<span class="text-sky-300 font-semibold">int</span> <span class="text-amber-200 font-semibold">main</span>() {
+    <span class="text-sky-300 font-semibold">int</span> jumlahPeti = <span class="text-gold">12</span>;
+    <span class="text-sky-300 font-semibold">float</span> beratPerPeti = <span class="text-gold">45.5</span>;
+    <span class="text-sky-300 font-semibold">float</span> totalBerat = jumlahPeti * beratPerPeti;
+
+    printf(<span class="text-emerald-300">"Total muatan kapal: %.1f kg\n"</span>, totalBerat);
+    <span class="text-sky-300 font-semibold">return</span> <span class="text-gold">0</span>;
+}</code></pre>
+                    </div>
+
+                    <div class="lg:col-span-5 space-y-4">
+                        <div class="bg-white rounded-3xl p-6 border border-stone-200/80 shadow-sm">
+                            <h3 class="font-bold text-navy text-base mb-3 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-gold-dark">menu_book</span>
+                                Anatomi Singkat Kode
+                            </h3>
+                            <ol class="list-decimal pl-5 space-y-2 text-sm text-slate-600 leading-relaxed">
+                                <li><code class="font-mono text-xs font-bold text-navy bg-parchment px-1.5 py-0.5 rounded">int</code> menyimpan bilangan bulat seperti jumlah peti.</li>
+                                <li><code class="font-mono text-xs font-bold text-navy bg-parchment px-1.5 py-0.5 rounded">float</code> menyimpan angka desimal pecahan seperti berat barang.</li>
+                                <li>Operator <code class="font-mono text-xs font-bold text-navy bg-parchment px-1.5 py-0.5 rounded">*</code> mengalikan kedua variabel secara otomatis.</li>
+                            </ol>
+                        </div>
+
+                        <div class="rounded-2xl bg-navy-dark p-5 font-mono text-xs text-slate-200 shadow-md">
+                            <strong class="block text-sky-300 mb-1.5">OUTPUT TERMINAL:</strong>
+                            <p>&gt; Total muatan kapal: <span class="text-gold font-bold">546.0 kg</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section CTA / Unduh Modul Lengkap -->
+        <section id="cta" class="py-16 bg-parchment">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="rounded-3xl bg-navy p-8 sm:p-12 text-white shadow-2xl shadow-navy-dark/25 grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-8 space-y-4">
+                        <span class="font-mono text-xs font-bold tracking-widest uppercase text-gold">Perbekalan Lengkap Google Drive</span>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold leading-snug">Unduh Modul Lengkap Pembelajaran ALPRO (Tahap 01–06)</h2>
+                        <p class="text-sm sm:text-base text-white/85 leading-relaxed">
+                            Seluruh tahapan belajar mulai dari Konsep Algoritma, Tipe Data &amp; Variabel, Percabangan If–Else, Perulangan, Array, sampai Fungsi &amp; Rekursif. Dikemas secara ringkas dan praktis.
+                        </p>
+                        <div class="flex flex-wrap gap-3 pt-1 font-mono text-xs font-bold text-gold">
+                            <span>FOLDER GOOGLE DRIVE</span>
+                            <span>&bull;</span>
+                            <span>6 BAB LENGKAP</span>
+                            <span>&bull;</span>
+                            <span>SIAP AKSES</span>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-4 flex lg:justify-end">
+                        <a href="#LINK-FOLDER-DRIVE-UTAMA" target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-gold hover:bg-amber-400 text-navy-dark font-bold text-sm shadow-lg hover:-translate-y-0.5 transition-all">
+                            <span class="material-symbols-outlined">add_to_drive</span>
+                            Buka Folder Modul (Drive)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-navy text-white/80">
+        <div class="max-w-7xl mx-auto px-6 py-14 grid md:grid-cols-12 gap-10">
+            
+            <!-- Brand + Slot Template Logo -->
+            <div class="md:col-span-5 space-y-4">
+                <a href="index.html" class="group inline-flex items-center gap-3.5">
+                    <div class="w-14 h-14 flex items-center justify-center shrink-0">
+                        <img src="img/logo.png" alt="Logo ALPRO" class="w-full h-full object-contain scale-110"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <span class="hidden w-full h-full items-center justify-center font-mono text-[10px] font-bold text-gold tracking-tighter">
+                            LOGO
+                        </span>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <h3 class="font-serif text-2xl font-bold text-white group-hover:text-gold transition-colors leading-tight">
+                            ALPRO Treasure Map
+                        </h3>
+                        <span class="font-mono text-[10px] uppercase tracking-widest text-sky-300/90 mt-0.5">
+                            Eksplorasi Algoritma &amp; Pemrograman
+                        </span>
+                    </div>
+                </a>
+
+                <p class="text-sm text-white/80 leading-relaxed max-w-md">
+                    Peta ekspedisi interaktif Algoritma dan Pemrograman dasar. Dirancang khusus bagi Siswa SMK/SMA dan Mahasiswa agar dapat menavigasi logika komputasi tanpa kecemasan akademik.
+                </p>
+            </div>
+
+            <!-- Navigasi Logbook -->
+            <div class="md:col-span-3 space-y-3">
+                <h4 class="font-mono text-xs font-bold tracking-widest uppercase text-gold">Navigasi Logbook</h4>
+                <div class="flex flex-col space-y-2.5 text-sm">
+                    <a href="index.html" class="hover:text-gold transition-colors">Beranda Ekspedisi</a>
+                    <a href="petabelajar.html" class="hover:text-gold transition-colors">Peta Jalur 6 Tahap</a>
+                    <a href="sumberbelajar.html" class="hover:text-gold transition-colors">Gudang Sumber Belajar</a>
+                    <a href="tentang.html" class="hover:text-gold transition-colors">Tentang &amp; Filosofi Maritim</a>
+                </div>
+            </div>
+
+            <!-- Kontak Stasiun -->
+            <div class="md:col-span-4 space-y-3">
+                <h4 class="font-mono text-xs font-bold tracking-widest uppercase text-gold">Kontak Stasiun</h4>
+                <p class="text-sm text-white/80">Punya keluhan atau pertanyaan seputar website?</p>
+                <a class="inline-block font-mono text-xs text-sky-300 underline underline-offset-4 hover:text-gold transition-colors break-all" href="mailto:putrioktaviani7@student.upi.edu">
+                    putrioktaviani7@student.upi.edu
+                </a>
+            </div>
+        </div>
+
+        <div class="border-t border-white/15">
+            <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+                <p class="text-white/70">&copy; 2026 Putri Fajriah Oktaviani. Hak cipta dilindungi.</p>
+                <p class="font-mono font-bold tracking-wider uppercase text-gold">Modul Pembelajaran ALPRO Pendidikan Ilmu Komputer</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Eksternal -->
+    <script src="js/main.js"></script>
+    <script src="js/data/tahapan.js"></script>
+    <script src="js/sumberbelajar.js"></script>
+</body>
+</html>

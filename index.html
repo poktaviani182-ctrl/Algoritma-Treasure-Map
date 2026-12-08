@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALPRO TREASURE MAP</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN & Konfigurasi -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+</head>
+<body class="bg-parchment text-slate-800 font-sans antialiased selection:bg-gold/30 selection:text-navy-dark">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="sticky top-0 z-50 bg-navy/95 backdrop-blur-md text-white border-b border-white/10 shadow-lg shadow-navy-dark/15">
+        <div class="w-full px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+            
+            <!-- Brand Logo -->
+            <a href="index.html" class="group flex items-center gap-3.5 shrink-0">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 flex items-center justify-center shrink-0">
+                    <img src="img/logo.png" alt="Logo ALPRO" class="w-full h-full object-contain scale-110"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <span class="hidden w-full h-full items-center justify-center font-mono text-[10px] font-bold text-gold tracking-tighter">
+                        LOGO
+                    </span>
+                </div>
+
+                <div class="flex flex-col">
+                    <span class="font-serif text-xl sm:text-[22px] font-bold tracking-tight text-white group-hover:text-gold transition-colors leading-tight">
+                        ALPRO Treasure Map
+                    </span>
+                    <span class="font-mono text-[10px] sm:text-[11px] uppercase tracking-widest text-sky-300/90 mt-0.5">
+                        Eksplorasi Algoritma & Pemrograman
+                    </span>
+                </div>
+            </a>
+
+            <!-- Tombol Hamburger Mobile -->
+            <button id="hamburger-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl hover:bg-white/10 transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex items-center gap-8 lg:gap-9">
+                <a href="index.html" class="relative py-2 text-[15px] font-semibold text-white after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2.5px] after:bg-gold after:rounded-full">Beranda</a>
+                <a href="petabelajar.html" class="py-2 text-[15px] font-normal text-white/80 hover:text-white transition-colors">Peta Belajar</a>
+                <a href="sumberbelajar.html" class="py-2 text-[15px] font-normal text-white/80 hover:text-white transition-colors">Sumber Belajar</a>
+                <a href="tentang.html" class="py-2 text-[15px] font-normal text-white/80 hover:text-white transition-colors">Tentang</a>
+            </nav>
+
+            <!-- Tombol CTA Kanan -->
+            <div class="hidden md:block shrink-0">
+                <a href="petabelajar.html" class="inline-flex items-center px-6 py-2.5 rounded-full bg-gold hover:bg-amber-400 text-navy-dark text-sm font-bold shadow-md shadow-black/20 hover:-translate-y-0.5 transition-all">
+                    Mulai Belajar
+                </a>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-white/10 px-6 py-4 space-y-3">
+            <a href="index.html" class="block py-2 text-[15px] font-semibold text-gold">Beranda</a>
+            <a href="petabelajar.html" class="block py-2 text-[15px] font-normal text-white/85 hover:text-white">Peta Belajar</a>
+            <a href="sumberbelajar.html" class="block py-2 text-[15px] font-normal text-white/85 hover:text-white">Sumber Belajar</a>
+            <a href="tentang.html" class="block py-2 text-[15px] font-normal text-white/85 hover:text-white">Tentang</a>
+            <a href="petabelajar.html" class="block text-center mt-2 py-2.5 rounded-full bg-gold text-navy-dark text-sm font-bold">Mulai Belajar</a>
+        </div>
+    </header>
+
+    <!-- ================= KONTEN UTAMA (MAIN) ================= -->
+    <main>
+
+        <!-- Section Hero -->
+        <section id="hero" class="relative overflow-hidden py-16 md:py-24 bg-gradient-to-br from-[#fcfaf5] via-[#f4ede0] to-[#eae0cc]">
+            <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-gold/15 blur-3xl"></div>
+            <div class="pointer-events-none absolute bottom-10 -left-20 w-80 h-80 rounded-full bg-navy/10 blur-3xl"></div>
+
+            <div class="max-w-7xl mx-auto px-6 relative">
+                <div class="grid lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+                    
+                    <div class="lg:col-span-6 space-y-6">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold/15 border border-gold/30 font-mono text-[11px] font-bold tracking-widest uppercase text-gold-dark">
+                            <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                            Ekspedisi Algoritma & Pemrograman
+                        </span>
+
+                        <h1 class="font-serif text-4xl sm:text-5xl font-extrabold text-slate-900 leading-[1.15] tracking-tight">
+                            Petualangan Belajar Alpro
+                            <em class="block font-semibold italic text-gold-dark mt-2">Dimulai dari Sini</em>
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+                            Platform interaktif bagi mahasiswa baru untuk menguasai fondasi algoritma dan pemrograman dari nol dengan panduan terstruktur.
+                        </p>
+
+                        <div class="flex flex-wrap items-center gap-4 pt-2">
+                            <a href="petabelajar.html" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gold hover:bg-amber-400 text-navy-dark font-bold text-sm shadow-lg shadow-gold/25 hover:-translate-y-0.5 transition-all">
+                                Mulai Petualangan 
+                            </a>
+                            <a href="#pulau" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white/85 hover:bg-white text-slate-800 border border-stone-300/80 font-semibold text-sm shadow-sm hover:-translate-y-0.5 transition-all">
+                                Lihat Peta Rute
+                            </a>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-4">
+                            <div class="p-4 rounded-2xl bg-white/80 backdrop-blur-sm border border-stone-200/80 shadow-sm hover:shadow-md transition-shadow">
+                                <span class="block font-mono text-[10px] font-bold tracking-wider uppercase text-gold-dark mb-1">Jalur Lengkap</span>
+                                <span class="block text-lg sm:text-xl font-bold text-slate-900">6 Pulau</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">Materi Dasar</span>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/80 backdrop-blur-sm border border-stone-200/80 shadow-sm hover:shadow-md transition-shadow">
+                                <span class="block font-mono text-[10px] font-bold tracking-wider uppercase text-gold-dark mb-1">Aksesibilitas</span>
+                                <span class="block text-lg sm:text-xl font-bold text-slate-900">100% Ramah</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">Mudah Digunakan</span>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/80 backdrop-blur-sm border border-stone-200/80 shadow-sm hover:shadow-md transition-shadow">
+                                <span class="block font-mono text-[10px] font-bold tracking-wider uppercase text-gold-dark mb-1">Pelayaran</span>
+                                <span class="block text-lg sm:text-xl font-bold text-slate-900">Gratis</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">Tanpa Batas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 relative pb-12 sm:pb-16">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-navy-dark/20 border-4 border-white transform lg:rotate-1 hover:rotate-0 transition-transform duration-500">
+                            <img src="img/laptop.jpg" alt="Petualangan Belajar Alpro" class="w-full aspect-[4/3] object-cover">
+                        </div>
+                        
+                        <div class="sm:w-[88%] mx-auto sm:mx-0 sm:ml-auto -mt-12 sm:-mt-20 relative z-10 rounded-2xl bg-navy border border-white/15 shadow-2xl shadow-navy-dark/40 overflow-hidden transform lg:-rotate-1 hover:rotate-0 transition-transform duration-300">
+                            <div class="flex items-center justify-between px-4 py-2.5 bg-navy-dark border-b border-white/10">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                </div>
+                                <span class="font-mono text-[11px] font-bold tracking-wider text-sky-200">LOGBOOK_NAVIGASI.C</span>
+                            </div>
+<pre class="p-4 sm:p-5 font-mono text-xs sm:text-sm leading-relaxed text-slate-200 overflow-x-auto"><code><span class="text-sky-300 font-semibold">int</span> main() {
+    <span class="text-gold font-semibold">Pelaut</span> mhs = siapkan_logika();
+    <span class="text-sky-300 font-semibold">while</span>(mhs.semangat) {
+        jelajahi_algoritma(&mhs);
+    }
+    <span class="text-sky-300 font-semibold">return</span> HARTA_KARUN;
+}</code></pre>
+                        </div> 
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Prinsip -->
+        <section id="prinsip" class="py-20 bg-parchment-dark/60 border-y border-gold/20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="max-w-2xl mx-auto text-center mb-14">
+                    <span class="font-mono text-xs font-bold tracking-widest uppercase text-gold-dark">Pedoman Navigasi</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-3">Kenapa Memulai Ekspedisi Bersama Kami?</h2>
+                    <p class="text-slate-600 text-base leading-relaxed">Panduan ramah pemula bagi siswa SMA/SMK dan Mahasiswa untuk menaklukkan logika pemrograman dari nol.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-7">
+                    <article class="group flex flex-col bg-white rounded-3xl border border-stone-200/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden">
+                        <div class="p-7 flex-1">
+                            <span class="inline-block px-3 py-1 rounded-full bg-gold-soft font-mono text-[11px] font-bold text-gold-dark mb-4">PRINSIP #01</span>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2.5 group-hover:text-navy transition-colors">Terstruktur &amp; Bertahap</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">Kurikulum bertingkat dari logika dasar hingga struktur data tanpa lonjakan materi.</p>
+                        </div>
+                        <div class="px-7 py-3.5 bg-parchment border-t border-stone-100 font-medium text-xs text-navy flex items-center justify-between">
+                            <span>Alur Belajar Bertahap</span>
+                            <span class="text-gold-dark font-bold">&rarr;</span>
+                        </div>
+                    </article>
+
+                    <article class="group flex flex-col bg-white rounded-3xl border border-stone-200/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden">
+                        <div class="p-7 flex-1">
+                            <span class="inline-block px-3 py-1 rounded-full bg-gold-soft font-mono text-[11px] font-bold text-gold-dark mb-4">PRINSIP #02</span>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2.5 group-hover:text-navy transition-colors">Bahasa Sederhana &amp; Ramah</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">Konsep pemrograman dijelaskan lewat analogi kehidupan nyata yang mudah dipahami.</p>
+                        </div>
+                        <div class="px-7 py-3.5 bg-parchment border-t border-stone-100 font-medium text-xs text-navy flex items-center justify-between">
+                            <span>Analogi Sehari-hari</span>
+                            <span class="text-gold-dark font-bold">&rarr;</span>
+                        </div>
+                    </article>
+
+                    <article class="group flex flex-col bg-white rounded-3xl border border-stone-200/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden">
+                        <div class="p-7 flex-1">
+                            <span class="inline-block px-3 py-1 rounded-full bg-gold-soft font-mono text-[11px] font-bold text-gold-dark mb-4">PRINSIP #03</span>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2.5 group-hover:text-navy transition-colors">Gratis &amp; Mudah Diakses</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">Akses penuh tanpa langganan untuk mendukung mahasiswa di seluruh penjuru.</p>
+                        </div>
+                        <div class="px-7 py-3.5 bg-parchment border-t border-stone-100 font-medium text-xs text-navy flex items-center justify-between">
+                            <span>Terbuka gratis untuk semua</span>
+                            <span class="text-gold-dark font-bold">&rarr;</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Pulau -->
+        <section id="pulau" class="py-20 bg-gradient-to-b from-parchment to-[#f2eadb]">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                    <div>
+                        <span class="font-mono text-xs font-bold tracking-widest uppercase text-gold-dark">Rute Penjelajahan</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-2">Sekilas Ekspedisi: 6 Pulau Pengetahuan</h2>
+                        <p class="text-slate-600 text-base">Peta jalur 6 pos navigasi untuk menguasai pemrograman dari nol.</p>
+                    </div>
+                    <a href="petabelajar.html" class="self-start md:self-auto inline-flex items-center gap-2 px-6 py-3 rounded-full bg-navy hover:bg-navy-light text-white font-semibold text-sm shadow-md hover:-translate-y-0.5 transition-all">
+                        Buka Peta Belajar Lengkap &rarr;
+                    </a>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="pulau-grid">
+                    <!-- Pos 01 -->
+                    <article class="group flex flex-col justify-between p-6 rounded-3xl bg-white border border-stone-200/80 shadow-sm hover:shadow-lg hover:border-gold/60 hover:-translate-y-1 transition-all" data-pos="1">
+                        <div class="flex items-start justify-between gap-3 mb-6">
+                            <div>
+                                <span class="block font-mono text-[11px] font-bold tracking-wider uppercase text-gold-dark mb-1.5">Pos 01 // Pelabuhan Awal</span>
+                                <h3 class="text-xl font-bold text-slate-900 group-hover:text-navy transition-colors">Logika &amp; Flowchart</h3>
+                            </div>
+                            <span class="shrink-0 px-3 py-1 rounded-full bg-stone-100 text-slate-500 font-mono text-[11px] font-bold">Terkunci</span>
+                        </div>
+                        <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-medium text-slate-500">
+                            <span>Siap Dibuka</span>
+                            <span class="text-navy font-semibold group-hover:translate-x-1 transition-transform">Tahap 1 &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Pos 02 -->
+                    <article class="group flex flex-col justify-between p-6 rounded-3xl bg-white border border-stone-200/80 shadow-sm hover:shadow-lg hover:border-gold/60 hover:-translate-y-1 transition-all" data-pos="2">
+                        <div class="flex items-start justify-between gap-3 mb-6">
+                            <div>
+                                <span class="block font-mono text-[11px] font-bold tracking-wider uppercase text-gold-dark mb-1.5">Pos 02 // Samudra Data</span>
+                                <h3 class="text-xl font-bold text-slate-900 group-hover:text-navy transition-colors">Pulau Variabel &amp; Tipe Data</h3>
+                            </div>
+                            <span class="shrink-0 px-3 py-1 rounded-full bg-stone-100 text-slate-500 font-mono text-[11px] font-bold">Terkunci</span>
+                        </div>
+                        <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-medium text-slate-500">
+                            <span>Siap Dibuka</span>
+                            <span class="text-navy font-semibold group-hover:translate-x-1 transition-transform">Tahap 2 &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Pos 03 -->
+                    <article class="group flex flex-col justify-between p-6 rounded-3xl bg-white border border-stone-200/80 shadow-sm hover:shadow-lg hover:border-gold/60 hover:-translate-y-1 transition-all" data-pos="3">
+                        <div class="flex items-start justify-between gap-3 mb-6">
+                            <div>
+                                <span class="block font-mono text-[11px] font-bold tracking-wider uppercase text-gold-dark mb-1.5">Pos 03 // Teluk Keputusan</span>
+                                <h3 class="text-xl font-bold text-slate-900 group-hover:text-navy transition-colors">Persimpangan (If-Else)</h3>
+                            </div>
+                            <span class="shrink-0 px-3 py-1 rounded-full bg-stone-100 text-slate-500 font-mono text-[11px] font-bold">Terkunci</span>
+                        </div>
+                        <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-medium text-slate-500">
+                            <span>Siap Dibuka</span>
+                            <span class="text-navy font-semibold group-hover:translate-x-1 transition-transform">Tahap 3 &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Pos 04 -->
+                    <article class="group flex flex-col justify-between p-6 rounded-3xl bg-white border border-stone-200/80 shadow-sm hover:shadow-lg hover:border-gold/60 hover:-translate-y-1 transition-all" data-pos="4">
+                        <div class="flex items-start justify-between gap-3 mb-6">
+                            <div>
+                                <span class="block font-mono text-[11px] font-bold tracking-wider uppercase text-gold-dark mb-1.5">Pos 04 // Samudra Spiral</span>
+                                <h3 class="text-xl font-bold text-slate-900 group-hover:text-navy transition-colors">Laut Berulang (Loops)</h3>
+                            </div>
+                            <span class="shrink-0 px-3 py-1 rounded-full bg-stone-100 text-slate-500 font-mono text-[11px] font-bold">Terkunci</span>
+                        </div>
+                        <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-medium text-slate-500">
+                            <span>Siap Dibuka</span>
+                            <span class="text-navy font-semibold group-hover:translate-x-1 transition-transform">Tahap 4 &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Pos 05 -->
+                    <article class="group flex flex-col justify-between p-6 rounded-3xl bg-white border border-stone-200/80 shadow-sm hover:shadow-lg hover:border-gold/60 hover:-translate-y-1 transition-all" data-pos="5">
+                        <div class="flex items-start justify-between gap-3 mb-6">
+                            <div>
+                                <span class="block font-mono text-[11px] font-bold tracking-wider uppercase text-gold-dark mb-1.5">Pos 05 // Labirin Kristal</span>
+                                <h3 class="text-xl font-bold text-slate-900 group-hover:text-navy transition-colors">Benteng Larik (Array)</h3>
+                            </div>
+                            <span class="shrink-0 px-3 py-1 rounded-full bg-stone-100 text-slate-500 font-mono text-[11px] font-bold">Terkunci</span>
+                        </div>
+                        <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-medium text-slate-500">
+                            <span>Siap Dibuka</span>
+                            <span class="text-navy font-semibold group-hover:translate-x-1 transition-transform">Tahap 5 &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Pos 06 -->
+                    <article class="group flex flex-col justify-between p-6 rounded-3xl bg-gradient-to-br from-white to-gold-soft/60 border-2 border-gold/50 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all" data-pos="6">
+                        <div class="flex items-start justify-between gap-3 mb-6">
+                            <div>
+                                <span class="block font-mono text-[11px] font-bold tracking-wider uppercase text-gold-dark mb-1.5">Pos 06 // Puncak Kejayaan</span>
+                                <h3 class="text-xl font-bold text-slate-900">Harta Karun: Mini Project</h3>
+                            </div>
+                            <span class="shrink-0 px-3 py-1 rounded-full bg-gold text-navy-dark font-mono text-[11px] font-bold shadow-sm">Tujuan Utama</span>
+                        </div>
+                        <div class="pt-4 border-t border-gold/20 flex items-center justify-between text-xs font-bold text-gold-dark">
+                            <span>Pelaut Mandiri</span>
+                            <span>Tahap Akhir &#9733;</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section FAQ -->
+        <section id="faq" class="py-20 bg-parchment-dark/70">
+            <div class="max-w-3xl mx-auto px-6">
+                <div class="text-center mb-12">
+                    <span class="font-mono text-xs font-bold tracking-widest uppercase text-gold-dark">Panduan Pemula</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-3">Tanya Jawab Ekspedisi</h2>
+                    <p class="text-slate-600">Pertanyaan umum mahasiswa baru yang hendak berlayar di samudra pemrograman.</p>
+                </div>
+
+                <div class="space-y-4">
+                    <details class="group bg-white rounded-2xl border border-stone-200/80 shadow-sm open:shadow-md transition-all">
+                        <summary class="flex items-center justify-between gap-4 p-6 font-semibold text-slate-900 cursor-pointer list-none">
+                            <span>Apakah saya harus menguasai matematika tingkat tinggi untuk mulai?</span>
+                            <span class="w-8 h-8 rounded-full bg-parchment flex items-center justify-center text-gold-dark group-open:rotate-90 transition-transform duration-200">&#10095;</span>
+                        </summary>
+                        <div class="px-6 pb-6 pt-1 text-sm text-slate-600 leading-relaxed border-t border-stone-100">
+                            Tidak harus! Logika dasar matematika sekolah sudah cukup karena materi fokus pada pemahaman konsep dan pemrograman dari nol.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white rounded-2xl border border-stone-200/80 shadow-sm open:shadow-md transition-all">
+                        <summary class="flex items-center justify-between gap-4 p-6 font-semibold text-slate-900 cursor-pointer list-none">
+                            <span>Bahasa pemrograman apa yang dipelajari dalam petualangan ini?</span>
+                            <span class="w-8 h-8 rounded-full bg-parchment flex items-center justify-center text-gold-dark group-open:rotate-90 transition-transform duration-200">&#10095;</span>
+                        </summary>
+                        <div class="px-6 pb-6 pt-1 text-sm text-slate-600 leading-relaxed border-t border-stone-100">
+                            Fokus utama pembelajaran adalah fondasi dasar logika pemrograman dan bahasa C / C++ yang sangat ramah bagi pemula.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white rounded-2xl border border-stone-200/80 shadow-sm open:shadow-md transition-all">
+                        <summary class="flex items-center justify-between gap-4 p-6 font-semibold text-slate-900 cursor-pointer list-none">
+                            <span>Bagaimana jika saya mengalami kebuntuan saat mengerjakan latihan?</span>
+                            <span class="w-8 h-8 rounded-full bg-parchment flex items-center justify-center text-gold-dark group-open:rotate-90 transition-transform duration-200">&#10095;</span>
+                        </summary>
+                        <div class="px-6 pb-6 pt-1 text-sm text-slate-600 leading-relaxed border-t border-stone-100">
+                            Kamu bisa melihat petunjuk bertahap (hint) atau memanfaatkan fitur diskusi dan gudang sumber belajar yang sudah disediakan.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section CTA -->
+        <section id="cta" class="py-20 bg-parchment">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="relative overflow-hidden rounded-3xl bg-navy p-8 sm:p-12 lg:p-14 text-white shadow-2xl shadow-navy-dark/25">
+                    <div class="pointer-events-none absolute -right-16 -bottom-16 w-72 h-72 rounded-full bg-gold/15 blur-2xl"></div>
+
+                    <div class="grid lg:grid-cols-12 gap-10 items-center relative z-10">
+                        <div class="lg:col-span-7 space-y-5">
+                            <span class="inline-block font-mono text-xs font-bold tracking-widest uppercase text-gold">Jurnal Keberangkatan Pelaut</span>
+                            <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight">Temukan Hartamu, Mulai Petualangan Hari Ini!</h2>
+                            <p class="text-white/85 text-base leading-relaxed max-w-xl">
+                                Nyalakan Lentera Logikamu dan Bergabunglah bersama Siswa dan Mahasiswa Lainnya dalam Petualangan Menaklukkan Algoritma dari Baris Pertama.
+                            </p>
+
+                            <div class="flex flex-wrap gap-4 pt-3">
+                                <a href="petabelajar.html" class="px-7 py-3.5 rounded-full bg-gold hover:bg-amber-400 text-navy-dark font-bold text-sm shadow-lg hover:-translate-y-0.5 transition-all">
+                                    Mulai Jelajahi Sekarang
+                                </a>
+                                <a href="sumberbelajar.html" class="px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm transition-all">
+                                    Lihat Gudang Sumber
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-5">
+                            <div class="relative max-w-sm mx-auto lg:ml-auto rounded-2xl overflow-hidden border-2 border-white/20 shadow-xl transform rotate-1 hover:rotate-0 transition-transform">
+                                <img src="img/harta karun.jpg" alt="Harta Karun Logika Pemrograman" class="w-full aspect-[4/3] object-cover">
+                                <div class="absolute inset-x-3 bottom-3 py-2 px-3 rounded-xl bg-navy-dark/90 backdrop-blur-sm border border-white/15 text-center font-mono text-[11px] font-bold tracking-wider text-gold">
+                                    HARTA KARUN: LOGIKA PEMROGRAMAN
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-navy text-white/80">
+        <div class="max-w-7xl mx-auto px-6 py-14 grid md:grid-cols-12 gap-10">
+            
+            <!-- Brand Logo -->
+            <div class="md:col-span-5 space-y-4">
+                <a href="index.html" class="group inline-flex items-center gap-3.5">
+                    <div class="w-14 h-14 flex items-center justify-center shrink-0">
+                        <img src="img/logo.png" alt="Logo ALPRO" class="w-full h-full object-contain scale-110"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <span class="hidden w-full h-full items-center justify-center font-mono text-[10px] font-bold text-gold tracking-tighter">
+                            LOGO
+                        </span>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <h3 class="font-serif text-2xl font-bold text-white group-hover:text-gold transition-colors leading-tight">
+                            ALPRO Treasure Map
+                        </h3>
+                        <span class="font-mono text-[10px] uppercase tracking-widest text-sky-300/90 mt-0.5">
+                            Eksplorasi Algoritma & Pemrograman
+                        </span>
+                    </div>
+                </a>
+
+                <p class="text-sm text-white/80 leading-relaxed max-w-md">
+                    Peta ekspedisi interaktif Algoritma dan Pemrograman dasar. Dirancang khusus bagi Siswa SMK/SMA dan Mahasiswa agar dapat menavigasi logika komputasi tanpa kecemasan akademik.
+                </p>
+            </div>
+
+            <!-- Navigasi Logbook -->
+            <div class="md:col-span-3 space-y-3">
+                <h4 class="font-mono text-xs font-bold tracking-widest uppercase text-gold">Navigasi Logbook</h4>
+                <div class="flex flex-col space-y-2.5 text-sm">
+                    <a href="index.html" class="hover:text-gold transition-colors">Beranda Ekspedisi</a>
+                    <a href="petabelajar.html" class="hover:text-gold transition-colors">Peta Jalur 6 Tahap</a>
+                    <a href="sumberbelajar.html" class="hover:text-gold transition-colors">Gudang Sumber Belajar</a>
+                    <a href="tentang.html" class="hover:text-gold transition-colors">Tentang & Filosofi Maritim</a>
+                </div>
+            </div>
+
+            <!-- Kontak Stasiun -->
+            <div class="md:col-span-4 space-y-3">
+                <h4 class="font-mono text-xs font-bold tracking-widest uppercase text-gold">Kontak Stasiun</h4>
+                <p class="text-sm text-white/80">Punya keluhan atau pertanyaan seputar website?</p>
+                <a class="inline-block font-mono text-xs text-sky-300 underline underline-offset-4 hover:text-gold transition-colors break-all" href="mailto:putrioktaviani7@student.upi.edu">
+                    putrioktaviani7@student.upi.edu
+                </a>
+            </div>
+        </div>
+
+        <div class="border-t border-white/15">
+            <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+                <p class="text-white/70">&copy; 2026 Putri Fajriah Oktaviani. Hak cipta dilindungi.</p>
+                <p class="font-mono font-bold tracking-wider uppercase text-gold">Modul Pembelajaran ALPRO Pendidikan Ilmu Komputer</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Eksternal -->
+    <script src="js/main.js"></script>
+    <script src="js/progress.js"></script>
+    <script src="js/beranda.js"></script>
+</body>
+</html>
