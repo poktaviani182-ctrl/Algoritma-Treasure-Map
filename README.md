@@ -42,7 +42,7 @@ Mempelajari pemrograman dari nol sering kali terasa membingungkan karena kurangn
    * Latar belakang pembuatan website, filosofi maritim, serta pilar pedagogis.
    * Kartu interaktif **Wasiat Pelaut Logika** (tips mentalitas belajar bagi pemula) dan informasi pengembang.
 
-## 🎨 Desain & Teknologi
+🎨 Desain & Teknologi
 
 **Teknologi:** HTML5, CSS3, JavaScript (Vanilla JS & `localStorage`)
 **Tipografi:**
