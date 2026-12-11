@@ -1,16 +1,20 @@
-🗺️ Algoritma dan Pemrograman Treasure Map: Belajar dan Menjelajahi Materi
+# 🗺️ Algoritma dan Pemrograman Treasure Map: Belajar dan Menjelajahi Materi
 
 Website **Roadmap Belajar Algoritma dan Pemrograman** untuk pemula yang dikemas dengan konsep visual **Peta Harta Karun**. Proyek ini disusun untuk memenuhi **Tugas Besar Project UAS Pemrograman Internet (Semester 3)** dengan tema Pendidikan.
 
-📖 Tentang Proyek
+---
+
+## 📖 Tentang Proyek
 
 Mempelajari pemrograman dari nol sering kali terasa membingungkan karena kurangnya alur belajar yang jelas. **ALPRO Treasure Map** hadir sebagai panduan visual yang mengubah tahapan belajar menjadi sebuah perjalanan eksplorasi maritim—lengkap dengan titik awal, rute pos singgah (pulau), hingga tujuan akhir berupa *mini project* sebagai "harta karun".
 
-**Tanpa Login & Tanpa Database:** Langsung akses seluruh materi secara gratis kapan saja.
-**Pelacakan Progres Otomatis:** Menyimpan progres belajar secara lokal di browser menggunakan `localStorage`.
-**Ramah Pemula:** Bahasa sederhana, estimasi durasi belajar di tiap pos, serta contoh kode C yang mudah dipraktikkan.
+* **Tanpa Login & Tanpa Database:** Langsung akses seluruh materi secara gratis kapan saja.
+* **Pelacakan Progres Otomatis:** Menyimpan progres belajar secara lokal di browser menggunakan `localStorage`.
+* **Ramah Pemula:** Bahasa sederhana, estimasi durasi belajar di tiap pos, serta contoh kode C yang mudah dipraktikkan.
 
-🏝️ Peta Rute Belajar (6 Tahap)
+---
+
+## 🏝️ Peta Rute Belajar (6 Tahap)
 
 | No | Nama Pos / Pulau | Materi Utama |
 | :-: | :--- | :--- |
@@ -21,7 +25,9 @@ Mempelajari pemrograman dari nol sering kali terasa membingungkan karena kurangn
 | **05** | **Benteng Larik** | Array dan Fungsi |
 | **06** | **Harta Karun** | Mini Project Program Sederhana *(Terbuka setelah Tahap 01–05 selesai)* |
 
-✨ Fitur & Struktur Halaman
+---
+
+## ✨ Fitur & Struktur Halaman
 
 1. **Beranda (`index.html`)**
    * Hero section maritim dengan simulasi terminal kode bahasa C (`LOGBOOK_NAVIGASI.C`).
@@ -42,20 +48,24 @@ Mempelajari pemrograman dari nol sering kali terasa membingungkan karena kurangn
    * Latar belakang pembuatan website, filosofi maritim, serta pilar pedagogis.
    * Kartu interaktif **Wasiat Pelaut Logika** (tips mentalitas belajar bagi pemula) dan informasi pengembang.
 
-🎨 Desain & Teknologi
+---
 
-**Teknologi:** HTML5, CSS3, JavaScript (Vanilla JS & `localStorage`)
-**Tipografi:**
+## 🎨 Desain & Teknologi
+
+* **Teknologi:** HTML5, CSS3, JavaScript (Vanilla JS & `localStorage`)
+* **Tipografi:**
   * *Playfair Display* — Judul utama dan nuansa petualangan klasik.
   * *Inter* — Teks narasi, navigasi, dan antarmuka yang bersih.
   * *JetBrains Mono* — Blok kode bahasa C, terminal, dan label teknis.
-  **Palet Warna Utama:**
+* **Palet Warna Utama:**
   * `#F5F2EA` (Latar Perkamen Hangat)
   * `#173B57` (Maritim Navy)
   * `#D5A441` (Aksen Emas Harta Karun)
   * `#0D1F2D` (Latar Editor Kode)
-    
-👩‍💻 Identitas Pembuat
+
+---
+
+## 👩‍💻 Identitas Pembuat
 
 * **Nama:** Putri Fajriah Oktaviani
 * **NIM:** 2501702
